@@ -17,7 +17,7 @@ import json
 import mock_data  # Import our 'database'
 
 # Configuration
-GEMINI_API_KEY = "AIzaSyALtrDZFOqRlgNLHwdYlk52G9ZRPkvK2cE"
+GEMINI_API_KEY = "XYZ"
 HISTORY_FILE = "chat_history.log"
 
 def initialize_gemini():
@@ -146,3 +146,4 @@ if __name__ == "__main__":
         auth=auth_list,
         auth_message="Please login to ShopAssist\n(Try: demo / demo123)"
     )
+
