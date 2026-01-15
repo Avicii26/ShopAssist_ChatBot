@@ -1,0 +1,5 @@
+# Google Generative AI SDK for Gemini
+google-generativeai
+
+# Gradio for simple web interface
+gradio
